@@ -159,3 +159,5 @@ If `KIDEX_ENFORCE_AUTH=false`, route protection is bypassed for local or bootstr
 - Sensitive mutations and exports are written to the persistent audit log.
 - Invite delivery can run in Gmail mode or mock mode depending on whether an admin has linked Google access.
 - Weak-network buffering currently protects assessment submission-adjacent state, development plan saves, and governed follow-up notes.
+
+[Project board review and manual movement journal](docs/PROJECT_BOARD_MOVEMENT_LOG.md).
